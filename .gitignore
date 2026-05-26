@@ -1,0 +1,8 @@
+# Ignore everything by default
+*
+
+# Allow specific files to be tracked
+!.git/
+!.gitignore
+!app.py
+!requirements.txt
